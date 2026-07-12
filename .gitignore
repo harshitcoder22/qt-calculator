@@ -1,0 +1,17 @@
+# Build directories
+release/
+debug/
+
+# Qt generated files
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+Makefile
+Makefile.*
+
+# Object files
+*.o
+*.obj
+*.so
+*.dll
+*.exe
